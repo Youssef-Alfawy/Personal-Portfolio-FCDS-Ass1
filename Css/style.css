@@ -652,6 +652,20 @@ ul.project-stack li:hover {
   color: var(--muted);
 }
 
+.progress-projects .project-card--contacthub {
+  background-color: #f1f7fd;
+  border-color: #d3e5f8;
+}
+
+.progress-projects .project-card--contacthub h4,
+.progress-projects .project-card--contacthub .project-number {
+  color: #2878d8;
+}
+
+.progress-projects .project-card--contacthub .project-progress {
+  color: #2878d8;
+}
+
 .progress-projects .status-building {
   color: #2878d8;
   background-color: #e7f1fc;
@@ -1720,167 +1734,5 @@ ul.timeline-list {
 
   .footer-brand p {
     max-width: 280px;
-  }
-}
-
-
-/* Portfolio refinement: FESEKAA featured project */
-.projects-grid {
-  align-items: stretch;
-}
-.progress-projects {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 420px));
-  justify-content: center;
-}
-.project-card--fesekaa {
-  overflow: hidden;
-  padding: 18px;
-  color: #fff8f0;
-  background: linear-gradient(145deg, #1a1a1a 0%, #221c18 100%);
-  border: 1px solid rgba(255, 106, 0, 0.42);
-  box-shadow: 0 10px 28px rgba(25, 18, 12, 0.2);
-}
-.project-card--fesekaa:hover {
-  border-color: #ff6a00;
-  box-shadow: 0 15px 34px rgba(249, 115, 22, 0.2);
-}
-.fesekaa-cover {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  margin-bottom: 18px;
-  border-radius: 13px;
-  background: linear-gradient(135deg, #30231b, #151515 72%);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.32);
-}
-.fesekaa-cover-fallback {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  color: #fff8f0;
-  background:
-    radial-gradient(circle at 80% 15%, rgba(255, 106, 0, .22), transparent 38%),
-    linear-gradient(135deg, #30231b, #171513 72%);
-}
-.fesekaa-cover-mark {
-  display: grid;
-  place-items: center;
-  width: 46px;
-  height: 46px;
-  border-radius: 14px;
-  color: #1a1a1a;
-  background: #ff6a00;
-  font-size: 21px;
-}
-.fesekaa-cover-word {
-  color: #fff8f0;
-  font-size: clamp(27px, 4vw, 42px);
-  line-height: 1;
-  font-weight: 800;
-  letter-spacing: 2px;
-}
-.fesekaa-cover-caption {
-  color: #ff9a52;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-.fesekaa-cover-image {
-  position: relative;
-  z-index: 1;
-  display: block;
-  width: 100%;
-  height: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  object-position: center;
-  border-radius: inherit;
-  transition: transform .45s ease;
-}
-.project-card--fesekaa:hover .fesekaa-cover-image {
-  transform: scale(1.035);
-}
-.project-card--fesekaa .fesekaa-badge {
-  align-self: flex-start;
-  margin: 0 0 12px;
-  border: 1px solid rgba(255, 106, 0, .5);
-  background: rgba(255, 106, 0, .14);
-  color: #ffb477;
-}
-.project-card--fesekaa h4 {
-  margin-bottom: 10px;
-  color: #fff8f0;
-  font-size: 25px;
-  letter-spacing: .4px;
-}
-.project-card--fesekaa p {
-  color: rgba(255, 248, 240, .82);
-}
-.project-card--fesekaa .project-stack li {
-  color: #ffe2cc;
-  background: rgba(255, 248, 240, .08);
-  border: 1px solid rgba(255, 248, 240, .13);
-}
-.project-card--fesekaa .project-stack li i {
-  color: #ff8a35;
-  margin-right: 4px;
-}
-.project-card--fesekaa .project-actions {
-  gap: 9px;
-}
-.project-card--fesekaa .project-actions a.project-btn {
-  min-height: 40px;
-  padding: 9px 15px;
-  border-radius: 999px;
-  font-size: 12px;
-  font-weight: 700;
-  text-align: center;
-}
-.project-card--fesekaa .project-btn-primary {
-  color: #1a1a1a;
-  background: #ff6a00;
-  border-color: #ff6a00;
-}
-.project-card--fesekaa .project-btn-primary:hover {
-  color: #1a1a1a;
-  background: #f97316;
-  border-color: #f97316;
-}
-.project-card--fesekaa .project-btn-outline {
-  color: #fff8f0;
-  background: transparent;
-  border: 1px solid rgba(255, 248, 240, .38);
-}
-.project-card--fesekaa .project-btn-outline:hover {
-  color: #ffb477;
-  border-color: #ff6a00;
-  background: rgba(255, 106, 0, .08);
-}
-.project-card--fesekaa .project-btn-ghost {
-  color: #ffb477;
-  background: rgba(255, 106, 0, .08);
-  border: 1px solid rgba(255, 106, 0, .28);
-}
-.project-card--fesekaa .fesekaa-preview-note {
-  margin-top: 9px;
-  color: #c9b5a5;
-  font-size: 11px;
-}
-@media (max-width: 700px) {
-  .project-card--fesekaa {
-    padding: 15px;
-  }
-  .project-card--fesekaa .project-actions {
-    flex-direction: column;
-    align-items: stretch;
-  }
-  .project-card--fesekaa .project-actions a {
-    justify-content: center;
-    width: 100%;
   }
 }
